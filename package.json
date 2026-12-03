@@ -1,0 +1,51 @@
+{
+  "name": "music-mcp-server",
+  "version": "0.0.5",
+  "description": "Trunks Music MCP Server - Professional music analytics tools for AI agents",
+  "type": "module",
+  "main": "dist/index.js",
+  "exports": {
+    ".": "./dist/index.js",
+    "./http": "./dist/http.js",
+    "./server": "./dist/server.js"
+  },
+  "bin": {
+    "music-mcp-server": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pentaa-studio/Trunks-Music-Data.git",
+    "directory": "mcp-server"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "trunks",
+    "music",
+    "analytics",
+    "ai",
+    "cursor",
+    "claude"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
