@@ -18,8 +18,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/pentaa-studio/Trunks-Music-Data.git",
-    "directory": "mcp-server"
+    "url": "git+https://github.com/pentaa-studio/music-mcp-server.git"
   },
   "keywords": [
     "mcp",
@@ -47,5 +46,9 @@
   },
   "engines": {
     "node": ">=18"
+  },
+  "homepage": "https://github.com/pentaa-studio/music-mcp-server#readme",
+  "bugs": {
+    "url": "https://github.com/pentaa-studio/music-mcp-server/issues"
   }
 }
