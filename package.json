@@ -1,12 +1,11 @@
 {
   "name": "music-mcp-server",
-  "version": "0.0.5",
-  "description": "Trunks Music MCP Server - Professional music analytics tools for AI agents",
+  "version": "1.0.0",
+  "description": "Trunks for Artists MCP server: talk to your Trunks team (Manager, Lawyer, Press officer…) from Claude, ChatGPT or Cursor",
   "type": "module",
   "main": "dist/index.js",
   "exports": {
     ".": "./dist/index.js",
-    "./http": "./dist/http.js",
     "./server": "./dist/server.js"
   },
   "bin": {
@@ -28,7 +27,9 @@
     "analytics",
     "ai",
     "cursor",
-    "claude"
+    "claude",
+    "artists",
+    "music-career"
   ],
   "scripts": {
     "build": "tsc",
